@@ -1,0 +1,6 @@
+{
+  "name": "Гранки — Корректура и типографика рукописей DOCX",
+  "description": "Литературная корректура, типографика по правилам русского языка и бережное сохранение авторского стиля для рукописей в формате DOCX.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
